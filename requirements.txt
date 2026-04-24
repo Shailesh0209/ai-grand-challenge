@@ -1,0 +1,42 @@
+# torch>=2.0.0
+# pandas>=2.0.0
+# faster-whisper>=1.0.0
+# requests>=2.31.0
+# nvidia-cudnn-cu12>=9.1.0
+# pyannote.audio>=3.1.0
+# torchaudio>=2.0.0
+# soundfile>=0.12.0
+
+
+
+
+# ===============================
+# Base Deep Learning Stack (CUDA 12.1 compatible)
+# ===============================
+# torch==2.4.1+cu121
+# torchaudio==2.4.1
+# torchcodec==0.2.3
+# --extra-index-url https://download.pytorch.org/whl/cu121
+
+# ===============================
+# Pyannote Offline Diarization
+# ===============================
+pyannote.audio==3.1.0
+pyannote.pipeline==3.0.1
+
+# ===============================
+# Audio / ML Utilities
+# ===============================
+soundfile>=0.12.1
+numpy>=1.24,<2.0
+scipy>=1.10.0
+librosa>=0.10.2
+numba>=0.58
+tqdm>=4.66.0
+
+# ===============================
+# Optional but Recommended
+# ===============================
+ffmpeg-python>=0.2.0      # wrapper (still install system ffmpeg)
+pandas>=2.0.0             # for CSV output convenience
+matplotlib>=3.7.0         # optional plotting utilities

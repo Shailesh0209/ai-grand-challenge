@@ -1,0 +1,29 @@
+# Python/runtime artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+.env/
+.env_*/
+
+# Large/generated deliverables
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# Generated pipeline outputs
+output/
+*-output/
+SD_*.csv
+SID_*.csv
+ASR-*.csv
+ASR_*.csv
+LID_*.csv
+NMT_*.csv
+
+# Local machine/editor files
+.DS_Store
+*.inetloc
+
