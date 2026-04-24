@@ -59,7 +59,7 @@ omegaconf==2.3.0
 optuna==4.5.0
 packaging==25.0
 pandas==2.0.3
-pillow==10.4.0
+pillow==12.2.0
 platformdirs==4.3.6
 pooch==1.8.2
 primePy==1.3
